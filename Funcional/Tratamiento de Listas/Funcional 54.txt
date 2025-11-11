@@ -1,0 +1,4 @@
+map (mcd 32) [16,12,8]
+
+Respuesta que se obtiene:
+[16,4,8]

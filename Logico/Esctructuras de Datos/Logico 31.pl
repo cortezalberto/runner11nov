@@ -1,0 +1,11 @@
+persona(nombre('Pablo'),telefono('55652254'),sexo('M'),edad(35)).
+persona(nombre('Edgardo'),telefono('159827378'),sexo('M'),edad(35)).
+persona(nombre('Mariana'),telefono('912837679'),sexo('F'),edad(35)).
+existepersona(X):-persona(X,_,_,_).
+mostrar(X):-persona(X,_,_,_).
+mostrarmujeres(X):-persona(nombre(X),_,sexo('F'),_).
+varonesmayores(X):-persona(nombre(X),_,sexo('M'),edad(Y)),Y>21.
+casado(nombre('Mauricio'),nombre('Carina')).
+casadocontelefono(X):-(casado(nombre(X),_);casado(_,nombre(X))),persona(nombre(X),telefono(Tel),_,_),Tel\==''.
+visita(nombre('Carlos'),nombre('Carina')).
+casados(X):-casado(X,_);casado(_,X).

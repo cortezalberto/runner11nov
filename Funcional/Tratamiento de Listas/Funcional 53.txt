@@ -1,0 +1,4 @@
+map (potencia 2) [3,4,5]
+
+Respuesta que se obtiene:
+[8,16,32]

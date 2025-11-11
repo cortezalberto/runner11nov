@@ -1,0 +1,14 @@
+padre(persona('R',101,75),persona('A',102,50)).
+padre(persona('R',101,75),persona('B',103,50)).
+padre(persona('R',101,75),persona('C',104,60)).
+padre(persona('A',102,50),persona('D',105,40)).
+padre(persona('A',102,50),persona('E',106,30)).
+padre(persona('E',106,30),persona('H',107,5)).
+padre(persona('B',103,50),persona('F',108,30)).
+padre(persona('B',103,50),persona('G',109,20)).
+padre(persona('F',108,30),persona('I',110,10)).
+padre(persona('F',108,30),persona('J',111,5)).
+padre(persona('G',109,20),persona('K',112,12)).
+ascendientes(X,Y):-padre(Y,X).
+ascendientes(X,Y):-padre(Z,X),ascendientes(Z,Y).
+descendientes(X,Y):-ascendientes(Y,X).
